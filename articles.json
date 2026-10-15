@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-01",
+  "updated": "2026-10-15",
   "source": "Europe PMC",
   "query": "(TITLE:theranostic* OR TITLE:radiotheranostic* OR TITLE:radioligand OR TITLE:radiopharmaceutical* OR TITLE:radiotracer* OR TITLE:radiolabel* OR TITLE:\"radionuclide therapy\" OR TITLE:\"targeted alpha therapy\" OR TITLE:\"peptide receptor radionuclide therapy\" OR TITLE:PSMA OR TITLE:DOTATATE OR TITLE:DOTATOC OR TITLE:FAPI) NOT (TITLE:soil OR TITLE:food OR TITLE:radon OR TITLE:environmental OR TITLE:dietary OR TITLE:water OR TITLE:\"risk assessment\" OR TITLE:foodstuff*)",
   "affiliationFilter": [
@@ -50,6 +50,46 @@
   ],
   "articles": [
     {
+      "title": "A case of metastasectomy following multiple courses of radionuclide therapy for distant metastatic pheochromocytoma.",
+      "summary": "Pheochromocytomas and paragangliomas (PPGLs) are neuroendocrine tumors derived from chromaffin cells that produce catecholamines. The primary treatment for PPGLs is surgical resection, and even in cases with distant metastases, metastasectomy may be considered.",
+      "authors": "Wada N, Kawata S, Obata Y, Tomimaru Y, Kozawa J, Shimomura I.",
+      "journal": "MED",
+      "year": "2026",
+      "date": "2026-10-05",
+      "country": "Japan",
+      "isotopes": [
+        "I-131",
+        "Lu-177"
+      ],
+      "url": "https://doi.org/10.1210/jcemcr/luag307"
+    },
+    {
+      "title": "Diagnostic accuracy of 18F-PSMA-1007 PET/CT and bone scintigraphy for detecting bone metastases in prostate cancer.",
+      "summary": "The performance of 18F-labeled prostate-specific membrane antigen (18F-PSMA-1007) positron emission tomography/computed tomography (PET/CT) and bone scintigraphy (BS) for detecting bone metastases in prostate cancer patients was compared.Materials and methodsOne hundred prostate cancer patients (initial staging, n = 9; biochemical recurrence, n = 63; metastatic castration-resistant prostate cancer (mCRPC), n = 15; m0CRPC, n = 13) underwent 18F-PSMA-1007 PET/CT and BS.",
+      "authors": "Kitajima K, Naka S, Hatano K, Uemura M, Sasaki H, Kamiya T, Kurimoto K, Katayama D, Kato H, Liu Y, Cardinale J, Giesel FL, Nonomura N, Watabe T.",
+      "journal": "MED",
+      "year": "2026",
+      "date": "2026-10-03",
+      "country": "Japan",
+      "isotopes": [
+        "F-18"
+      ],
+      "url": "https://doi.org/10.1007/s11604-026-02081-8"
+    },
+    {
+      "title": "Reconstruction robustness of liver-referenced adaptive thresholding for 68Ga-PSMA-11 PET/CT volumetry: a comparative analysis of systematic bias and individual-patient variability.",
+      "summary": "PSMA tumor volume (PSMA-TV) is increasingly investigated as a quantitative biomarker for treatment assessment and prognostic stratification in metastatic castration-resistant prostate cancer (mCRPC). However, PSMA-TV depends on segmentation methodology and may be affected by reconstruction-related changes in PET image characteristics.",
+      "authors": "Schötz E, Ufton D, Weindler J, Schmidt M, Roth KS, Drzezga A, Kobe C.",
+      "journal": "MED",
+      "year": "2026",
+      "date": "2026-10-03",
+      "country": "Germany",
+      "isotopes": [
+        "Ga-68"
+      ],
+      "url": "https://doi.org/10.1007/s12149-026-02298-7"
+    },
+    {
       "title": "Calibration and count rate performance of NaI(Tl) gamma counters for quantifying the activity 89Zr radiopharmaceuticals.",
       "summary": "Quantification of low activity samples using gamma counters is a common technique when investigating the biodistribution of experimental radiopharmaceuticals. Several human and pre-clinical trials have investigated 89Zr labeled compounds, utilizing gamma counter to quantify activity in blood or animal samples.",
       "authors": "Silosky M.",
@@ -61,6 +101,19 @@
         "Zr-89"
       ],
       "url": "https://doi.org/10.1002/acm2.70788"
+    },
+    {
+      "title": "One-step flow synthesis and [68Ga]Ga radiolabelling of metal phenolic network nanoparticles for in vivo PET tracking.",
+      "summary": "Metal-phenolic network (MPN) nanoparticles are growing in popularity as drug delivery vehicles due to their versatile binding interactions, with increased attention to their applications for positron emission tomography (PET) due to their inherent ability to coordinate radiometals. Whilst the ability to do this has only been shown with long-lived radionuclides such as 89Zr and 64Cu, the use of short-lived radionuclides remain unexplored due to the lengthy syntheses required.",
+      "authors": "Shepherd E, Carrascal Miniño A, Mishra A, Pellico J, Sengel J, T M de Rosales R, Surman AJ.",
+      "journal": "MED",
+      "year": "2026",
+      "date": "2026-10-01",
+      "country": "UK",
+      "isotopes": [
+        "Ga-68"
+      ],
+      "url": "https://doi.org/10.1039/d6nr01151a"
     },
     {
       "title": "Upconversion nanoplatform unlocks the theranostic potential of Lu-177 radiotherapy via c-MET axis targeting in head and neck squamous cell carcinoma.",
@@ -87,6 +140,32 @@
         "I-131"
       ],
       "url": "https://doi.org/10.1016/j.jconrel.2026.115239"
+    },
+    {
+      "title": "Patient Survival and Its Relation to Tumor Absorbed Dose in [177Lu]Lu-DOTATATE Therapy of Neuroendocrine Tumors.",
+      "summary": "[177Lu]Lu-DOTATATE is an established treatment for metastasized neuroendocrine tumors (NETs). It is postulated that a higher tumor absorbed dose (AD) improves clinical efficacy. The aim of this study was to assess the average AD of the entire tumor burden and analyze its effect on survival outcomes. This post hoc analysis included 81 patients with metastasized grade 1 and grade 2 NETs treated with [177Lu]Lu-DOTATATE individualized based on renal dosimetry.",
+      "authors": "Warfvinge CF, Kapidzic SC, Gustafsson J, Jessen L, Svensson J, Sundlöv A, Sjögreen Gleisner K.",
+      "journal": "MED",
+      "year": "2026",
+      "date": "2026-10-01",
+      "country": "Sweden",
+      "isotopes": [
+        "Lu-177"
+      ],
+      "url": "https://doi.org/10.2967/jnumed.125.271439"
+    },
+    {
+      "title": "Real-World Outcomes of [177Lu]Lu-PSMA-617 in the French Early-Access Program for Patients with Metastatic Castration-Resistant Prostate Cancer.",
+      "summary": "Metastatic castration-resistant prostate cancer (mCRPC) remains challenging to treat, especially after failure of standard therapies, such as androgen receptor pathway inhibitors and taxane-based chemotherapy. Radiopharmaceutical therapy with [177Lu]Lu-PSMA-617 targets prostate-specific membrane antigen (PSMA)-positive tumor cells.",
+      "authors": "Bailly C, Vija L, Somme F, Massard V, Barthélémy P, Giraudet AL, Godbert Y, Fléchon A, Girault S, Abadie-Lacourtoisie S, Viala C, Douillet A, Chêne S, Olivier P, Roubaud G.",
+      "journal": "MED",
+      "year": "2026",
+      "date": "2026-10-01",
+      "country": "France",
+      "isotopes": [
+        "Lu-177"
+      ],
+      "url": "https://doi.org/10.2967/jnumed.126.272721"
     },
     {
       "title": "PSMA-avid Pleural Solitary Fibrous Tumor Incidentally Detected on [ 18 F] Piflufolastat PSMA PET/CT.",
@@ -116,6 +195,74 @@
       "url": "https://doi.org/10.1097/rlu.0000000000006623"
     },
     {
+      "title": "A Phase 2, Open-Label, Randomized Controlled Trial Evaluating Safety and Efficacy of Dose-Intensified Versus Standard Dosing Regimens of [177Lu]Lu-PSMA-597 in mCRPC (OPTIMAL-PSMA).",
+      "summary": "OPTIMAL-PSMA aims to determine the safety and efficacy of a dose-intensified (intense induction followed by a maintenance period) regimen of [177Lu]Lu-PSMA-597 compared with the standard-of-care regimen (every 6 wk for up to 6 doses) in patients with metastatic castration-resistant prostate cancer (mCRPC).",
+      "authors": "Khan S, Papa N, Hioki T, Crumbaker M, Lee ST, Weickhardt A, Sharma S, Weir S, Luckerath K, Kwan E, Emmett L.",
+      "journal": "MED",
+      "year": "2026",
+      "date": "2026-10-01",
+      "country": "Wales",
+      "isotopes": [
+        "Lu-177"
+      ],
+      "url": "https://doi.org/10.2967/jnumed.126.272714"
+    },
+    {
+      "title": "Prospective evaluation of the PRIMARY score using [18F]PSMA-1007 PET/MRI in second-line prostate biopsies after negative MRI.",
+      "summary": "PSMA PET has been proposed for guiding targeted prostate biopsies. As the rate of clinically significant prostate cancer (csPCa) is positively correlated with PSA density (PSAd), a potential application for PSMA-guided biopsies may be men with negative MRI-first (PI-RADS-1-2) but increased PSAd.",
+      "authors": "Jochumsen MR, Medrud L, Dias AH, Pedersen MA, Stilling C, Bouchelouche K, Iversen P, Fledelius J, Tolbod LP, Grønnemark LF, Vind-Kezunovic S, Andersen MH, Berg KD.",
+      "journal": "MED",
+      "year": "2026",
+      "date": "2026-07-29",
+      "country": "Denmark",
+      "isotopes": [
+        "F-18"
+      ],
+      "url": "https://doi.org/10.1007/s00259-026-08070-3"
+    },
+    {
+      "title": "Evaluation of 9-Minute Dual-Energy Peak Time-Reduced 360° CZT Total-Body [177Lu]Lu-PSMA SPECT/CT Imaging with Comparisons to [68Ga]Ga-PSMA PET.",
+      "summary": "Eighteen-minute 360° cadmium zinc telluride (CZT) total-body 177Lu-labeled SPECT acquisitions on the single 113-keV 177Lu photopeak (SP-18) have been reported to be suitable for monitoring [177Lu]Lu-PSMA therapy. This study evaluated dual-energy 113- and 208-keV acquisitions with a more than 2-fold increase in acquired counts, allowing acquisition time to be reduced to 9 min (DP-9).",
+      "authors": "Boursier C, Heyer S, Zouaoui A, Roth N, Blum R, Claudin M, Olivier P, Marie PY, Verger A, Imbert L.",
+      "journal": "MED",
+      "year": "2026",
+      "date": "2026-10-01",
+      "country": "France",
+      "isotopes": [
+        "Lu-177",
+        "Ga-68"
+      ],
+      "url": "https://doi.org/10.2967/jnumed.126.272647"
+    },
+    {
+      "title": "Outcome Prediction After [177Lu]Lu-PSMA I&T in Metastatic Castration-Resistant Prostate Cancer: External Validation of a [68Ga]Ga-PSMA-11 PET-Based Model with [18F]F-Flotufolastat.",
+      "summary": "177Lu-prostate-specific membrane antigen (PSMA)-targeted radiopharmaceutical therapy is an established treatment for metastatic castration-resistant prostate cancer, though responses vary. A prognostic model using [68Ga]Ga-PSMA-11 PET-derived parameters was developed to predict therapy outcomes. This retrospective analysis validates the model in an independent cohort imaged with [18F]F-flotufolastat ([18F]rhPSMA-7.3 PET) before [177Lu]Lu-PSMA I&T.",
+      "authors": "Karimzadeh A, Fütterer C, Hansen K, Coban Ö, Hein S, Nekolla S, Heck M, Tauber R, Haller B, Gafita A, Weber WA, Eiber M, Rauscher I.",
+      "journal": "MED",
+      "year": "2026",
+      "date": "2026-10-01",
+      "country": "Germany",
+      "isotopes": [
+        "Lu-177",
+        "Ga-68",
+        "F-18"
+      ],
+      "url": "https://doi.org/10.2967/jnumed.125.270944"
+    },
+    {
+      "title": "Deciphering the phenotypic responses to 177Lu-based radioligand therapy to identify efficacious combinations.",
+      "summary": "Radioligand therapy (RLT) delivers radionuclides, such as Lutetium-177 (177Lu), to selectively target cancer cells. Despite the favourable clinical outcomes of 177Lu-based RLT, complete cure remains infrequent. A comprehensive understanding of its mode of action (MoA) is essential for strategic design of novel combination approaches that could improve therapeutic responses.",
+      "authors": "Ranzani M, Cicconi A, Sastre-Moreno G, Thapa A, Simon E, Reber J, Barlow J, Boursier ML, Cerutti A, Deberle L, Del Pozzo L, Elinati E, Geo L, Grinkevich V, Hartnagel C, Hindupur SK, Koler K, Menon S, Neves J, Schacher B, Shao N, Rajendra E, Reschke M, Schmelzle T, Smith GCM, Robinson HMR, Cortes-Cros M.",
+      "journal": "MED",
+      "year": "2026",
+      "date": "2026-07-23",
+      "country": "UK",
+      "isotopes": [
+        "Lu-177"
+      ],
+      "url": "https://doi.org/10.1007/s00259-026-08092-x"
+    },
+    {
       "title": "Rapid Lymphatic Clearance After Subcutaneous Extravasation of 177 Lu-PSMA-I&T Radioligand Therapy.",
       "summary": "Extravasation of therapeutic radiopharmaceuticals during radioligand therapy is uncommon. We report the first published case of subcutaneous extravasation of 177 Lu-PSMA-I&T, presenting with acute upper-arm swelling, pain, and transient autonomic symptoms. Early planar scintigraphy and SPECT/CT demonstrated intense radiotracer accumulation in the left upper arm, with rapid redistribution and near-complete clearance by 20 hours.",
       "authors": "Fakkert RK, van Nierop BJ, van Rooij R, Lam MGEH, de Keizer B.",
@@ -129,6 +276,35 @@
       "url": "https://doi.org/10.1097/rlu.0000000000006595"
     },
     {
+      "title": "Prognostic Value of a Composite Score Incorporating Baseline [18F]FDG PET/CT and [68Ga]Ga-PSMA-11 PET/CT When Screening for [177Lu]Lu-PSMA Treatment Eligibility (PROFILE Study).",
+      "summary": "We investigated the prognostic value of baseline [18F]FDG and [68Ga]Ga-PSMA-11 PET/CT in patients with metastatic castration-resistant prostate cancer treated with [177Lu]Lu-PSMA-617. In this multicenter retrospective study, the associations between several clinical, biologic, and radiologic parameters and overall survival (OS) were tested in a development cohort using univariable analyses, followed by the construction of a multivariable Cox model.",
+      "authors": "Jougla A, Nunes P, Giraudet AL, Olivier A, Blanc J, Cochet A, Ladoire S, Vrigneaud JM, Vija-Racaru L, Drouet C.",
+      "journal": "MED",
+      "year": "2026",
+      "date": "2026-10-01",
+      "country": "France",
+      "isotopes": [
+        "F-18",
+        "Ga-68",
+        "Lu-177"
+      ],
+      "url": "https://doi.org/10.2967/jnumed.126.272368"
+    },
+    {
+      "title": "Predicting tumour and organ dose in α-radiopharmaceutical therapy: a 89Zr-based dosimetric approach for 225Ac.",
+      "summary": "The aim of this study was to assess whether zirconium-89 (89Zr)-labelled antibodies can act as a surrogate for actinium-225 (225Ac)-labelled antibodies to predict tumour- and organ dose. To this end, we performed ex vivo biodistribution and dosimetry studies with two anti-CAIX antibodies (hG250 and FcRn(-)hG250), radiolabelled with 89Zr and 225Ac, in a renal cell carcinoma mouse model.",
+      "authors": "Merkx RIJ, Kleinendorst SC, Rijpkema M, Franssen GM, Morgenstern A, Bruchertseifer F, Wheatcroft MP, Oosterwijk E, Mulders PFA, Konijnenberg M, Heskamp S.",
+      "journal": "MED",
+      "year": "2026",
+      "date": "2026-07-15",
+      "country": "The Netherlands",
+      "isotopes": [
+        "Zr-89",
+        "Ac-225"
+      ],
+      "url": "https://doi.org/10.1007/s00259-026-08076-x"
+    },
+    {
       "title": "Review: Phosphorus-33 - Analysis of nuclear reactor production methods for potential application in radionuclide therapy for bone metastases.",
       "summary": "Phosphorus-33 (33P) has attracted growing interest as an alternative to phosphorus-32 (32P) for targeted radionuclide therapy. Its longer half-life (25.3 vs. 14.3 days), lower maximum beta energy (∼0.25 MeV vs. 1.7 MeV), and shorter median tissue penetration depth (0.135 mm vs. 3.65 mm) may make it particularly suitable for treating conditions such as bone metastases, where minimizing collateral damage to radiation-sensitive structures like red bone marrow is critical.",
       "authors": "Davenport B, Mendelsohn R, Landsberger S.",
@@ -140,176 +316,6 @@
         "P-33"
       ],
       "url": "https://doi.org/10.1016/j.apradiso.2026.112785"
-    },
-    {
-      "title": "Assessment of active fibrotic remodeling in patients with idiopathic pulmonary fibrosis (IPF)/progressive pulmonary fibrosis (PPF) using dual-time-point [68Ga]Ga-FAPI-46-PET/CT.",
-      "summary": "Progressive fibrosing interstitial lung diseases (ILD) continue to have a poor prognosis. To date, there is no imaging method that can reliably detect fibrotic remodeling processes or distinguish between active and dormant fibrotic changes in the lungs. The novel PET/CT with fibroblast activation protein inhibitor (FAPI) targets activated fibroblasts.",
-      "authors": "Grunert M, Horn V, Baudrexl JC, Buechele P, Hackenbroch C, Klemenz B, Beer AJ, Steinestel K, Gagiannis D.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-06-23",
-      "country": "Germany",
-      "isotopes": [
-        "Ga-68"
-      ],
-      "url": "https://doi.org/10.1016/j.ejrad.2026.113036"
-    },
-    {
-      "title": "High Somatostatin Receptor Expression in Alveolar Soft Part Sarcoma Detected by 68 Ga-DOTATOC PET/CT.",
-      "summary": "A patient with alveolar soft part sarcoma (ASPS) underwent FDG-PET/CT followed by a DOTATOC PET due to a suspicion of a pancreatic neuroendocrine tumor. DOTATOC PET showed no uptake in the pancreatic lesion but revealed high uptake in the primary ASPS in scapula and previously unrecognized metastases in the breast and skull, indicating high somatostatin receptor (SSTR) expression.",
-      "authors": "Gregersen T, Rose HK, Bærentzen S, Baad-Hansen T, Vendelbo MH.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-06-04",
-      "country": "Denmark",
-      "isotopes": [
-        "Ga-68"
-      ],
-      "url": "https://doi.org/10.1097/rlu.0000000000006329"
-    },
-    {
-      "title": "Baseline PSMA-ligand PET/CT as a predictive biomarker for early progression in metastatic castration-resistant prostate cancer patients undergoing [177Lu]Lu-PSMA-617 radioligand therapy.",
-      "summary": "To identify predictive biomarkers of early progression in patients with metastatic castration-resistant prostate cancer (mCRPC) treated with [¹⁷⁷Lu]Lu-PSMA-617 radioligand therapy (RLT). This retrospective single-center study included all consecutive mCRPC patients who initiated [¹⁷⁷Lu]Lu-PSMA-617 RLT outside of clinical trials between July 2022 and May 2025, receiving at least 2 injections, and had a minimum follow-up period of 6 months.",
-      "authors": "Mercier B, Dréano L, Neveu E, Estrade F, Mathieu R, Laguerre B, Crouzet L, Broyelle A, Bouvry C, Le Jeune F, Faudemer J, Farce J, Palard-Novello X.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-05-23",
-      "country": "France",
-      "isotopes": [
-        "Lu-177"
-      ],
-      "url": "https://doi.org/10.1007/s12149-026-02236-7"
-    },
-    {
-      "title": "Optimizing the treatment pathway in post-docetaxel mCRPC: PSMA-RLT vs cabazitaxel.",
-      "summary": "The management of metastatic castration-resistant prostate cancer (mCRPC) after progression on androgen receptor pathway inhibitors (ARPI) and docetaxel presents a critical therapeutic choice between cabazitaxel and [177Lu]Lu-PSMA-617 radioligand therapy (PSMA-RLT). This review provides a comprehensive analysis of efficacy, toxicity, biomarkers, and treatment sequencing to guide clinical decision-making.",
-      "authors": "Mattana F, Palesandro E, Dragonetti V, Curigliano G, Tucci M, Ceci F.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-09-21",
-      "country": "Italy",
-      "isotopes": [
-        "Lu-177"
-      ],
-      "url": "https://doi.org/10.1016/j.ctrv.2026.103216"
-    },
-    {
-      "title": "Impact of 18F-DCFPyL-PSMA PET/CT on Radiotherapy Planning and Treatment Intensification in Occult Biochemical Recurrence of Prostate Cancer After Radical Prostatectomy.",
-      "summary": "Biochemical recurrence (BCR) after radical prostatectomy (RP) frequently occurs despite negative conventional imaging, making salvage treatment decisions challenging. We evaluated the impact of 18F-DCFPyL-PSMA PET/CT on disease detection and radiotherapy planning in patients with occult BCR.",
-      "authors": "Amorelli F, Plaza P, Natali A, Blanco JS, Duran X, Foro P.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-09-09",
-      "country": "Spain",
-      "isotopes": [
-        "F-18"
-      ],
-      "url": "https://doi.org/10.3390/cancers18182919"
-    },
-    {
-      "title": "Head-to-head comparison of MRI-based PI-RR scoring system and 68 Ga-PSMA-PET/CT: enhancing prostate cancer recurrence detection after radical prostatectomy.",
-      "summary": "To compare the diagnostic performance of MRI using the PI-RR scoring system and PSMA-PET/CT in detecting prostate cancer (PCa) local recurrence after radical prostatectomy (RP), and to identify clinical and imaging variables independently associated with recurrence.Materials and methodsThis retrospective, multicenter study evaluated 119 patients with suspected PCa recurrence who underwent both MRI and PSMA-PET/CT; MRI was performed within a time window ranging from up to 3…",
-      "authors": "Laschena L, Pecoraro M, Messina E, Bicchetti M, Borrelli A, Dehghanpour A, Mezzapesa F, Landini N, De Vincentis G, Panebianco V.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-09-25",
-      "country": "Italy",
-      "isotopes": [
-        "Ga-68"
-      ],
-      "url": "https://doi.org/10.1007/s11547-026-02265-2"
-    },
-    {
-      "title": "Glypican-3 as a Theranostic Target in Hepatocellular Carcinoma.",
-      "summary": "Glypican-3 (GPC3) has emerged as an attractive molecular target for the imaging and therapy of hepatocellular carcinoma (HCC). It is highly expressed in most tumors but shows no or minimal expression in the normal adult liver and cirrhosis. This expression profile has stimulated the parallel development of GPC3-directed antibodies, antibody-drug conjugates, cellular immunotherapies, molecular imaging agents, and therapeutic radiopharmaceuticals.",
-      "authors": "Weber WA, Eiber M, Lapa C, Ehmer U.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-09-24",
-      "country": "Germany",
-      "isotopes": [
-        "Ac-225"
-      ],
-      "url": "https://doi.org/10.2967/jnumed.126.272814"
-    },
-    {
-      "title": "Correlation of apparent diffusion coefficient, FAP expression in IHC and [68Ga]Ga‑FAPI‑46 uptake using integrated PET/MRI in high-grade soft tissue sarcoma: initial exploratory results.",
-      "summary": "Fibroblast activation protein inhibitor (FAPI)-targeted positron emission tomography (PET) has emerged as a promising imaging approach in soft tissue sarcomas (STS), whereas magnetic resonance imaging (MRI) remains the diagnostic standard.",
-      "authors": "Hettler M, Menge F, Ludwig J, Nörenberg D, Schönberg SO, Hinterberger A, Wängler B, Wängler C, Rudolf H, Davarci G, Cieslik P, Cotarelo CL, Harbrücker M, Reißfelder C, Jakob J, Kunz WG, Grawe F.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-09-22",
-      "country": "Germany",
-      "isotopes": [
-        "Ga-68"
-      ],
-      "url": "https://doi.org/10.1186/s13550-026-01517-6"
-    },
-    {
-      "title": "Future scenarios of radioligand therapy in pheochromocytomas and paragangliomas.",
-      "summary": "Pheochromocytomas and paragangliomas (PPGL) are rare and heterogeneous neuroendocrine tumors for which therapeutic options remain limited, particularly in the metastatic or progressive setting. Radioligand therapy (RLT) has emerged as a promising strategy, leveraging tumor-specific molecular targets to deliver cytotoxic radiation.",
-      "authors": "Pacella S, Elisei F, Mattoli MV, Airò Farulla LS, Aliberti G, Rizzo A, Maccauro M.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-09-21",
-      "country": "Italy",
-      "isotopes": [
-        "I-131",
-        "Lu-177"
-      ],
-      "url": "https://doi.org/10.1186/s41824-026-00318-3"
-    },
-    {
-      "title": "Immunogenic cell death as a mechanism of synergy between sunitinib and 177Lu-DOTATATE peptide receptor radionuclide therapy in pancreatic neuroendocrine tumors.",
-      "summary": "Peptide receptor radionuclide therapy (PRRT) with ¹⁷⁷Lu-DOTATATE improves outcomes in neuroendocrine tumors (NETs), yet durable disease control remains limited in progressive pancreatic NET (pNET) and higher-grade disease. Combinations that enhance PRRT efficacy may be advantageous. As sunitinib has radiosensitizing and immunomodulatory effects, we explored the clinical activity and mechanistic basis of combining sunitinib with PRRT.",
-      "authors": "Essler M, Veit N, Müller A, Marinova M, Kreppel B.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-09-19",
-      "country": "Germany",
-      "isotopes": [
-        "Lu-177"
-      ],
-      "url": "https://doi.org/10.1038/s41420-026-03344-z"
-    },
-    {
-      "title": "Can early 68Ga-PSMA-11 PET/CT predict 6-month disease control in patients receiving first-line systemic therapy for metastatic clear-cell renal cell carcinoma? Protocol for the multicentre prospective phase II PSMA-RENAL study in Belgium.",
-      "summary": "The introduction of immune checkpoint inhibitors (ICIs) combined with tyrosine kinase inhibitors has improved outcomes in metastatic clear cell renal cell carcinoma (ccRCC). However, conventional imaging modalities often lack efficacy for response evaluation, facing challenges such as pseudo-progression, mixed responses or delayed responses.",
-      "authors": "Seront E, Lhommel R, Van Maanen A, Pasoglou V, Gizzi M, Grisay G, Tombal B.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-09-18",
-      "country": "Belgium",
-      "isotopes": [
-        "Ga-68"
-      ],
-      "url": "https://doi.org/10.1136/bmjopen-2026-119297"
-    },
-    {
-      "title": "Profiling proteomic responses in small intestinal neuroendocrine tumor GOT1 after [177Lu]Lu-DOTATATE therapy.",
-      "summary": "Peptide receptor radionuclide therapy with [177Lu]Lu-DOTATATE is an established treatment for somatostatin receptor-expressing neuroendocrine tumors. Although strong anti-tumor effects have been demonstrated in experimental models, curative responses in patients remain limited. Improved understanding of the molecular responses induced by [177Lu]Lu-DOTATATE may help identify strategies for treatment optimization.",
-      "authors": "Spetz JKE, Montelius ME, Berger E, Johansson JAM, Rassol N, Ljungberg M, Forssell-Aronsson EB.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-09-16",
-      "country": "Sweden",
-      "isotopes": [
-        "Lu-177"
-      ],
-      "url": "https://doi.org/10.1186/s12885-026-16975-3"
-    },
-    {
-      "title": "EARL-based quantitative evaluation of administered activity reduction for [68Ga]Ga-DOTATOC PET/CT on a 32-cm axial FOV digital BGO system: Phantom analysis and retrospective list-mode clinical assessment.",
-      "summary": "The increased sensitivity of long-axial field-of-view (FOV) digital PET/CT systems enables potential reductions in administered activity and/or acquisition time with respect to standard-field-of-view systems and established clinical protocols, while preserving quantitative performance.",
-      "authors": "Piai A, Bordigoni B, Antunovic L, Busnardo E, Canevari C, Fallanca F, Magnani P, Mapelli P, Chiti A, Del Vecchio A.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-09-17",
-      "country": "Italy",
-      "isotopes": [
-        "Ga-68"
-      ],
-      "url": "https://doi.org/10.1016/j.ejmp.2026.107197"
     }
   ]
 }
