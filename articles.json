@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-15",
+  "updated": "2026-12-02",
   "source": "Europe PMC",
   "query": "(TITLE:theranostic* OR TITLE:radiotheranostic* OR TITLE:radioligand OR TITLE:radiopharmaceutical* OR TITLE:radiotracer* OR TITLE:radiolabel* OR TITLE:\"radionuclide therapy\" OR TITLE:\"targeted alpha therapy\" OR TITLE:\"peptide receptor radionuclide therapy\" OR TITLE:PSMA OR TITLE:DOTATATE OR TITLE:DOTATOC OR TITLE:FAPI) NOT (TITLE:soil OR TITLE:food OR TITLE:radon OR TITLE:environmental OR TITLE:dietary OR TITLE:water OR TITLE:\"risk assessment\" OR TITLE:foodstuff*)",
   "affiliationFilter": [
@@ -49,6 +49,32 @@
     "Korea"
   ],
   "articles": [
+    {
+      "title": "Radiolabeling of Monoclonal Antibodies with Zirconium-89 for Immuno-PET Imaging.",
+      "summary": "Immuno-PET imaging has emerged as a transformative technique in molecular medicine, combining the high sensitivity of Positron Emission Tomography with the superior specificity of monoclonal antibodies. The success of this technology depends on the selection of a radionuclide whose physical half-life matches the biological pharmacokinetics of the targeting vector.",
+      "authors": "Saccullo E, Patamia V, Floresta G.",
+      "journal": "MED",
+      "year": "2027",
+      "date": "2027-01-01",
+      "country": "Italy",
+      "isotopes": [
+        "Zr-89"
+      ],
+      "url": "https://doi.org/10.1007/978-1-0716-5719-5_12"
+    },
+    {
+      "title": "Steroidal scaffolds in radiopharmaceutical chemistry: Synthetic strategies, receptor targeting, and theranostic applications.",
+      "summary": "Advances in medicinal chemistry and molecular medicine have accelerated the development of targeted strategies that deliver bioactive agents selectively to diseased tissues.",
+      "authors": "Kawka A, Koenig H, Pospieszny T.",
+      "journal": "MED",
+      "year": "2027",
+      "date": "2026-10-07",
+      "country": "Poland",
+      "isotopes": [
+        "F-18"
+      ],
+      "url": "https://doi.org/10.1016/j.ejmech.2026.119408"
+    },
     {
       "title": "Radiolabelled cyclodextrins to detect cervical cancer: a preclinical feasibility study.",
       "summary": "Radiolabelled cyclodextrins targeting prostaglandin E2 (PGE2) seem promising candidates for positron emission tomography (PET)-based molecular imaging of cervical cancer. Here, we evaluated the performance of gallium-68-labelled 2-hydroxypropyl-β-cyclodextrin (HPβCD) and randomly methylated β-cyclodextrin (RAMEB) for the in vivo PET detection of cervical cancer.",
@@ -102,6 +128,20 @@
       "url": "https://doi.org/10.1007/s00256-026-05354-5"
     },
     {
+      "title": "Differential Radiobiological Effects of Alpha and Beta-Minus-Emitter Targeted Radionuclide Therapy: DNA Damage and Survival.",
+      "summary": "Metastatic cancer remains a major challenge, demanding more effective and biologically informed therapeutic strategies. Targeted radionuclide therapy (TRT) holds significant promise, but limited understanding of treatment response and resistance hinders its optimization. This work aimed to improve TRT efficacy and overcome radioresistance by determining how radionuclide properties, administered activity, and subcellular localization govern radiobiological outcomes.",
+      "authors": "Winter RC, Bauder-Wüst U, Schäfer M, Remde Y, Roscher M, Perez RL, Benešová-Schäfer M.",
+      "journal": "MED",
+      "year": "2026",
+      "date": "2026-08-26",
+      "country": "Germany",
+      "isotopes": [
+        "Ac-225",
+        "Lu-177"
+      ],
+      "url": "https://doi.org/10.1016/j.ijrobp.2026.08.036"
+    },
+    {
       "title": "Novel dual-targeted gastrin-releasing peptide receptor and fibroblast activation protein radiopharmaceuticals for molecular imaging of heterogeneous breast tumors.",
       "summary": "The gastrin-releasing peptide receptor-targeted radioantagonist RM2 has shown promise for breast cancer imaging, but its limited metabolic stability may hamper in vivo performance. To improve stability and pharmacokinetics while addressing tumor heterogeneity, we developed two novel dual-targeted GRPR/fibroblast activation protein (FAP) heterodimeric radioligands, htdPP-01 and htdPP-02, combining RM2 with our patented eFAP scaffold.",
       "authors": "Paraïso P, Li L, Ma H, Illi N, Piet A, Handula M, de Ridder C, Stuurman D, van Deurzen CHM, Seimbille Y.",
@@ -128,188 +168,152 @@
       "url": "https://doi.org/10.1007/s12194-026-01124-z"
     },
     {
-      "title": "Radionuclidic Impurity Pathways in Cyclotron Production: Insights from 18F and Emerging Theranostic Radionuclides.",
-      "summary": "(1) Cyclotron production of medical radionuclides can generate unintended radionuclidic impurities, influencing product quality, radiation safety, and radioactive waste management. This review aims to establish a general mechanistic framework for the formation, transfer, and control of such impurities.",
-      "authors": "Jakubowska T, Długosz-Lisiecka M, Jankowski J, Biegała M.",
+      "title": "Intra-patient comparison of tracer uptake and biodistribution of [68Ga]Ga-FAPI-46 and [18F]AlF-FAPI-74.",
+      "summary": "To compare the tracer uptake and biodistribution of [68Ga]Ga-FAPI-46 and [18F]AlF-FAPI-74 in an intra-patient study design. This substudy of a large prospective trial included five patients with fibrotic lung disease who underwent both [68Ga]Ga-FAPI-46 and [18F]AlF-FAPI-74 PET/CT. Imaging was performed 60 min post-injection using EARL2-compliant reconstructions.",
+      "authors": "Deleu AL, Bondue B, Öztürk AA, Artigas C, Lacroix S, Vercauteren S, Marin C, Vanderlinden B, Taraji L, Lavis P, De Bontridder S, Wimana Z, Flamen P.",
       "journal": "MED",
       "year": "2026",
-      "date": "2026-11-05",
-      "country": "Poland",
-      "isotopes": [
-        "F-18"
-      ],
-      "url": "https://doi.org/10.3390/molecules31213987"
-    },
-    {
-      "title": "Incidental Detection of PSMA-Avid Thymic Squamous Cell Carcinoma on [68Ga]Ga-PSMA-11 PET/CT During Initial Prostate Cancer Staging.",
-      "summary": "A man in his 70s with biopsy-confirmed prostate adenocarcinoma underwent gallium-68-labeled prostate-specific membrane antigen (PSMA)-11 ([68Ga]Ga-PSMA-11) positron emission tomography/computed tomography (PET/CT) for initial staging. In addition to intense PSMA uptake in the prostate (maximum standardized uptake value [SUVmax], 15.3), PET/CT incidentally revealed a moderately PSMA-avid anterior mediastinal mass (SUVmax, 6.1).",
-      "authors": "Kim CY, Jeong SY.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-11-03",
-      "country": "Republic of Korea",
-      "isotopes": [
-        "Ga-68"
-      ],
-      "url": "https://doi.org/10.3390/diagnostics16213637"
-    },
-    {
-      "title": "When Safety Depends on Coincidence: A Near-Miss in Radium-223 Therapy Revealing Latent Vulnerabilities in Theranostics Emergency Care.",
-      "summary": "This article presents a near-miss event in which a patient with metastatic castration-resistant prostate cancer underwent emergency orthopedic surgery 21 days after Radium-223 administration. A safe outcome in this case depended on two coincidences: an incidental discovery of treatment history by a nurse and sufficient elapsed time for decay and clearance.",
-      "authors": "Makino S, Miyazawa K, Morota K, Katsuoka Y.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-11-13",
-      "country": "Japan",
-      "isotopes": [
-        "Ra-223"
-      ],
-      "url": "https://doi.org/10.1200/op-26-00791"
-    },
-    {
-      "title": "Tissue factor-specific sdAb radiotracers for molecular imaging in solid tumors.",
-      "summary": "Tissue factor (TF) expression has been associated with tumor aggressiveness and poor prognosis in several cancers. With the recent FDA approval of an antibody-drug-conjugate targeting TF, tisotumab vedotin for recurrent metastatic cervical cancer, companion diagnostic tools capable of capturing tumor heterogeneity are increasingly critical.",
-      "authors": "Dumas LS, De Groof TWM, Raes F, Lombardi C, Bacot S, André C, Debiossat M, Marlu R, Landry S, Ahmadi M, Ghezzi C, Fagret D, Lenormand JL, Devoogdt N, Hernot S, Broisat A.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-11-12",
+      "date": "2026-08-21",
       "country": "Belgium",
-      "isotopes": [
-        "Tc-99m"
-      ],
-      "url": "https://doi.org/10.1158/2767-9764.crc-26-0454"
-    },
-    {
-      "title": "Comparable Daughter Radionuclide Redistribution with Superior Tumor Absorbed Dose of the SSTR2 Antagonist [225Ac]Ac-SSO110 Versus [225Ac]Ac-DOTATATE.",
-      "summary": "It has been hypothesized that effective cellular internalization is required for the retention of 225Ac daughter radionuclides. Both the complex decay chain of 225Ac and the recoil-mediated release of daughters, particularly 213Bi (half-life, 46 min), raise concerns about redistribution that may reduce tumor absorbed dose (TAD) and increase off-target radiation exposure.",
-      "authors": "Desai P, Chouin N, Huber M, Mewis D, Sturzbecher-Hoehne M, Gericke G, Jaekel A.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-11-12",
-      "country": "Germany",
-      "isotopes": [
-        "Ac-225"
-      ],
-      "url": "https://doi.org/10.2967/jnumed.126.272589"
-    },
-    {
-      "title": "A SPECT-Guided, PET-Sparing Algorithm for PSMA Radiopharmaceutical Therapy Evaluation (SPARE).",
-      "summary": "[177Lu]Lu-PSMA radiopharmaceutical therapy is delivered as repeated cycles, yet the decision to continue or adapt treatment after the second cycle is not standardized. Posttherapy SPECT/CT is routinely performed but rarely used formally for response assessment. We developed a multimodality, response-adapted algorithm applied after cycle 2 and tested its concordance with real-world decisions.",
-      "authors": "Kassas M, Zekri M, Poenaru R, Kristanto P, Karfis I, Flamen P, Artigas C.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-11-12",
-      "country": "Belgium",
-      "isotopes": [
-        "Lu-177",
-        "F-18"
-      ],
-      "url": "https://doi.org/10.2967/jnumed.126.273398"
-    },
-    {
-      "title": "Radiolabeling of ortho/meta-[123I]iodo-Hoechst for proof of direct DNA strand breaks assisted by molecular modeling studies.",
-      "summary": "The use of Auger-Meitner electron-emitting radionuclides in particular has been intensively studied in recent decades, as their extremely short range in the nanometer range enables highly localized damage to DNA and other intracellular structures. Radionuclides such as 123I and 125I are ideal for such applications because they release dense cascades of low-energy electrons during their electron capture decay.",
-      "authors": "Pretze M, Tietze K, Velázquez-Libera JL, Freudenberg R, Runge R, Bundschuh RA, Caballero J, Kotzerke J.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-11-11",
-      "country": "Germany",
-      "isotopes": [
-        "I-123"
-      ],
-      "url": "https://doi.org/10.1016/j.cbi.2026.112430"
-    },
-    {
-      "title": "Quantitative Pertechnetate Capture by a Bambusuril-based Material: From Seawater Decontamination to Radiopharmaceutical Solutions.",
-      "summary": "Pertechnetate is central to nuclear waste management (99 TcO4 -) and nuclear medicine (99m TcO4 -), yet its selective capture from saline media at ultratrace concentrations remains an unsolved challenge. Here we show that bambusuril macrocycles binds 99 TcO4 - in water with micromolar affinity, forming well-defined host-guest complexes.",
-      "authors": "Šusterová M, Claude G, Rupf SM, Kataev EA, Abram U, Šindelář V.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-11-11",
-      "country": "Czech Republic",
-      "isotopes": [
-        "Tc-99"
-      ],
-      "url": "https://doi.org/10.1002/anie.4074668"
-    },
-    {
-      "title": "A 68Ga-Substituted Keggin Phosphotungstate as an Intrinsically Radiolabeled Inorganic PET Tracer for Cell Tracking.",
-      "summary": "Polyoxometalates (POMs) offer unique physicochemical properties for radiopharmaceutical design, yet their integration with clinically relevant radionuclides remains largely unexplored.",
-      "authors": "Duvanova E, Rieger J, Bamminger K, Gumerova NI, Mitterhauser M, Rompel A.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-11-11",
-      "country": "Austria",
-      "isotopes": [
-        "Ga-68"
-      ],
-      "url": "https://doi.org/10.1002/anie.9529520"
-    },
-    {
-      "title": "Early-phase single-time-point kidney dosimetry in 177Lu-DOTATATE therapy using a half-life fraction-based correction: a retrospective single-center evaluation.",
-      "summary": "Multi-time-point kidney dosimetry for 177Lu-DOTATATE peptide receptor radionuclide therapy (PRRT) is resource-intensive, and delayed-phase imaging is infeasible where PRRT is delivered during a short hospitalization.",
-      "authors": "Yokouchi A, Shibutani T, Konishi T, Yoneyama H, Matsubara K, Wakabayashi H.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-11-10",
-      "country": "Japan",
-      "isotopes": [
-        "Lu-177"
-      ],
-      "url": "https://doi.org/10.1007/s11604-026-02113-3"
-    },
-    {
-      "title": "[68Ga]Ga-FAPI-46 PET/CT and [18F]FDG PET/CT in polymyalgia rheumatica, ovarian teratoma, and reactive peritoneal lesions: a case report.",
-      "summary": "In this case report, we present a 76-year-old woman who presented with an adnexal mass, ascites, and peritoneal lesions, all features highly suspicious for ovarian cancer (OC). The patient was enrolled in a clinical trial evaluating the diagnostic performance and clinical value of [68Ga]Ga-fibroblast activation protein inhibitor-46 ([68Ga]Ga-FAPI-46) PET/CT, a novel PET tracer that has demonstrated promising results in OC.",
-      "authors": "Boye SLH, Zacho HD, Sylvest C, Szilvasy BG, Bentestuen M.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-10-27",
-      "country": "Denmark",
       "isotopes": [
         "Ga-68",
         "F-18"
       ],
-      "url": "https://doi.org/10.1093/bjrcr/uaag045"
+      "url": "https://doi.org/10.1007/s12149-026-02271-4"
     },
     {
-      "title": "Patient Communication and Radiation Safety in [177Lu]Lu-PSMA Radiopharmaceutical Therapy: International Survey of 102 Theranostic Centers.",
-      "summary": "[177Lu]Lu-PSMA radiopharmaceutical therapy (RPT) is increasingly administered worldwide in both inpatient and outpatient settings. Despite its growing use, there is no harmonized international guidance on what patients should be told before, during, and after therapy. This study aimed to capture current clinical practice and expert opinion to identify areas of consensus and divergence to develop a patient information template.",
-      "authors": "Zahner J, Unterrainer LM, Czernin J, Calais J, Eiber M, Fendler WP, Werner RA, Gardner L, Allen-Auerbach M, Benz MR.",
+      "title": "No-carrier-added 177Lu production eliminates persistent urine radioactivity: implications for safe expansion of targeted radionuclide therapy.",
+      "summary": "Objective¹⁷⁷Lu is an approved radionuclide for targeted radionuclide therapy (TRT), first established with ¹⁷⁷Lu-DOTATATE for neuroendocrine tumors, and subsequently with PSMA-targeted therapy. The widespread adoption of these therapies is expected to substantially increase radioactive waste generation. The long-lived isomer ¹⁷⁷ᵐLu, present as an impurity in ¹⁷⁷Lu preparations, may significantly affect the long-term radioactivity of urine waste.",
+      "authors": "Tsuchiya J, Narita T, Anzai T, Koyama S, Takino K, Yamada H, Yokoyama K, Asano D, Katsuta E, Akahoshi K, Ban D, Tateishi U.",
       "journal": "MED",
       "year": "2026",
-      "date": "2026-11-05",
-      "country": "Germany",
-      "isotopes": [
-        "Lu-177"
-      ],
-      "url": "https://doi.org/10.2967/jnumed.126.273336"
-    },
-    {
-      "title": "Preclinical Physiologically Based Pharmacokinetic Modeling of PSMA Radioligands: Demonstrating Nonspecific Retention and Reversible Albumin-Binding Effects.",
-      "summary": "Radiopharmaceutical therapy with prostate-specific membrane antigen (PSMA) radioligands has emerged as a promising treatment modality for metastatic androgen pathway modulator-resistant prostate cancer (formerly metastatic castration-resistant prostate cancer). Physiologically based pharmacokinetic (PBPK) modeling has been applied in clinical studies of PSMA radioligands.",
-      "authors": "Alvers A, Mapanao AK, Müller C, Bernhardt P.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-11-05",
-      "country": "Sweden",
-      "isotopes": [
-        "Lu-177"
-      ],
-      "url": "https://doi.org/10.2967/jnumed.126.272778"
-    },
-    {
-      "title": "PSMA Theranostics for Prostate Cancer: Evidence, Pitfalls, and Implementation in Japan.",
-      "summary": "Prostate-specific membrane antigen (PSMA) is a Type II transmembrane glycoprotein markedly overexpressed on prostate cancer cells, enabling a single molecular target to support both positron emission tomography (PET) imaging and targeted radionuclide therapy.",
-      "authors": "Hirata K, Watanabe S, Wakabayashi H, Kudo K, Nishie A.",
-      "journal": "MED",
-      "year": "2026",
-      "date": "2026-11-01",
+      "date": "2026-07-28",
       "country": "Japan",
       "isotopes": [
         "Lu-177"
       ],
-      "url": "https://doi.org/10.1111/iju.70686"
+      "url": "https://doi.org/10.1007/s12149-026-02267-0"
+    },
+    {
+      "title": "Phase I/IIa clinical trial of 68Ga-PSMA-11 synthesized by a newly developed automated module using cyclotron-generated 68Ga.",
+      "summary": "This Phase I/IIa study evaluated the safety, pharmacokinetics, internal radiation dosimetry, and image quality of cyclotron-produced ⁶⁸Ga-PSMA-11 synthesized using an automated module in a Japanese population. In this single-center trial, nine Japanese men (3 healthy volunteers, 6 prostate cancer patients) received a single intravenous injection of ⁶⁸Ga-PSMA-11 (4.0 MBq/kg). Safety, pharmacokinetics (blood/urine), and internal radiation dosimetry (serial PET/CT) were assessed.",
+      "authors": "Sugawara S, Okamoto S, Kanno N, Ukon N, Joho T, Takahashi K, Hoshi S, Kojima Y, Hashimoto Y, Ito YM, Hanada K, Kobayakawa M, Oriuchi N, Shiga T.",
+      "journal": "MED",
+      "year": "2026",
+      "date": "2026-07-24",
+      "country": "Japan",
+      "isotopes": [
+        "Ga-68"
+      ],
+      "url": "https://doi.org/10.1007/s12149-026-02262-5"
+    },
+    {
+      "title": "Prognostic value of baseline tumour SUVmean on survival outcomes in mCRPC patients treated with 177Lu-PSMA radioligand therapy: A systematic review and meta-analysis.",
+      "summary": "Baseline tumour SUVmean measured on PSMA PET/CT has been proposed as a prognostic biomarker in patients with metastatic castration-resistant prostate cancer (mCRPC) treated with ^177Lu-PSMA radioligand therapy (RLT), but published findings remain inconsistent. PubMed/MEDLINE, Scopus, Web of Science, EMBASE, and ProQuest were searched through July 2026 for cohort studies evaluating baseline SUVmean and outcomes in mCRPC treated with ^177Lu-PSMA RLT.",
+      "authors": "Saeedi N, Asgharzade F, Graham M, Jadvar H, Heidari P, Shariftabrizi A.",
+      "journal": "MED",
+      "year": "2026",
+      "date": "2026-11-29",
+      "country": "USA",
+      "isotopes": [
+        "Lu-177"
+      ],
+      "url": "https://doi.org/10.1053/j.semnuclmed.2026.11.001"
+    },
+    {
+      "title": "Beyond patient release: an integrated outpatient management workflow for Lutetium-177 radioligand therapy-a one-year real-world experience.",
+      "summary": "The expanding use of ¹⁷⁷Lu radioligand therapy (RLT) requires structured outpatient radiation-protection pathways. We evaluated the implementation and feasibility of an integrated workflow combining social assessment, administration monitoring, discharge dose rate measurement and individualized behavioural recommendations for patients receiving ¹⁷⁷Lu-DOTATATE or ¹⁷⁷Lu-PSMA-617.",
+      "authors": "Marino C, Panebianco S, Aricò D, Bambaci M, Bonanno E, Borzì GR, Cavalli N, Giacoppo G, Mammoliti A, Pace M, Stella G, Zirone L.",
+      "journal": "MED",
+      "year": "2026",
+      "date": "2026-11-30",
+      "country": "Italy",
+      "isotopes": [
+        "Lu-177"
+      ],
+      "url": "https://doi.org/10.1007/s00259-026-08278-3"
+    },
+    {
+      "title": "Baseline [68Ga]Ga-DOTANOC PET quantification for outcome prediction in patients with neuroendocrine tumours treated with [177Lu]Lu-DOTATATE PRRT.",
+      "summary": "Peptide receptor radionuclide therapy (PRRT) is an established therapeutic option for advanced somatostatin-receptor-expressing neuroendocrine tumours (NETs) patients. However, reproducible PET-derived biomarkers to stratify patients before treatment remain incompletely defined. This study evaluated whether pre-PRRT PET-derived parameters were associated with outcome.",
+      "authors": "Fortunati E, Lamberti G, Andrini E, Allegri V, Rizzini EL, Monte A, Di Franco M, Mosconi C, Morganti AG, Campana D, Fanti S, Ambrosini V.",
+      "journal": "MED",
+      "year": "2026",
+      "date": "2026-11-28",
+      "country": "Italy",
+      "isotopes": [
+        "Ga-68",
+        "Lu-177"
+      ],
+      "url": "https://doi.org/10.1007/s00259-026-08232-3"
+    },
+    {
+      "title": "Linker-controlled nuclear delivery strategy for Auger electron- and alpha particle-based radionuclide therapy.",
+      "summary": "Auger electron- and α-emitting radionuclides exhibit high linear energy transfer. Due to their short range, these radionuclides, especially Auger electrons, need to be efficiently delivered into the cell nucleus to ensure their therapeutic efficacy. In this study, we investigated a linker-controlled nuclear delivery strategy for next-generation targeted Auger/α therapy using 125I and 211At.",
+      "authors": "Echigo H, Munekane M, Mishiro K, Matsuya Y, Fuchigami T, Washiyama K, Takahashi K, Hazawa M, Ogawa K.",
+      "journal": "MED",
+      "year": "2026",
+      "date": "2026-11-23",
+      "country": "Japan",
+      "isotopes": [
+        "I-125",
+        "At-211"
+      ],
+      "url": "https://doi.org/10.1016/j.bioorg.2026.110809"
+    },
+    {
+      "title": "Test-retest repeatability of deep learning-enabled quantitative PET parameters and PROMISE criteria-based lesion index in 18F-DCFPyL PSMA-PET/CT.",
+      "summary": "PSMA-targeted PET/CT (PSMA-PET/CT) is increasingly used for prostate cancer staging, selection of patients for PSMA-directed radioligand therapy, and longitudinal assessment of treatment response.",
+      "authors": "Islam MZ, Gulpe A, Richter J, Werner RA, Bundschuh RA, Gorin MA, Pomper MG, Anand A, Rowe SP.",
+      "journal": "MED",
+      "year": "2026",
+      "date": "2026-11-27",
+      "country": "USA",
+      "isotopes": [
+        "F-18"
+      ],
+      "url": "https://doi.org/10.1007/s00259-026-08314-2"
+    },
+    {
+      "title": "[68Ga]Ga-FAPI-46 PET/CT in stage IV non-small cell lung cancer undergoing immune checkpoint blockade: Comparison to [18F]FDG PET/CT and role in response evaluation and prognosis.",
+      "summary": "To compare [68Ga]Ga-FAPI-46 PET/CT and [18F]FDG PET/CT in patients with stage IV non-small cell lung cancer (NSCLC) and to explore the potential of [68Ga]Ga-FAPI-46 PET/CT-derived parameters in evaluating treatment response to immune checkpoint blockade (ICB), as well as the association between total lesion (TL) FAPI and progression-free survival (PFS). Twenty patients with stage IV NSCLC were prospectively included in this exploratory study.",
+      "authors": "Risseeuw TA, Intema F, Borgonje PE, Andrews LM, de Klerk JMH, Herder GJM.",
+      "journal": "MED",
+      "year": "2026",
+      "date": "2026-11-27",
+      "country": "The Netherlands",
+      "isotopes": [
+        "Ga-68",
+        "F-18"
+      ],
+      "url": "https://doi.org/10.1007/s00259-026-08208-3"
+    },
+    {
+      "title": "Incremental value of [18F]FDG PET/CT for [177Lu]Lu-PSMA therapy selection in metastatic castration-resistant prostate cancer: A systematic review and meta-analysis.",
+      "summary": "We assessed how discordance definition, clinical selection, and denominator construction affect estimates of the additional information provided by [18F]fluorodeoxyglucose (FDG) PET/CT before therapy with [177Lu]Lu-labeled ligands targeting prostate-specific membrane antigen (PSMA). Scopus, PubMed/MEDLINE and Web of Science were searched through 13 July 2026. Thirty-two reports were retained.",
+      "authors": "Chiaravalloti A, Di Biagio D, Calabria F, Urbano N, Zanon C, Schillaci O.",
+      "journal": "MED",
+      "year": "2026",
+      "date": "2026-11-26",
+      "country": "Italy",
+      "isotopes": [
+        "F-18",
+        "Lu-177"
+      ],
+      "url": "https://doi.org/10.1016/j.urolonc.2026.11.015"
+    },
+    {
+      "title": "Evaluation of hematological toxicity of lutetium-177 DOTATATE treatment in patients with advanced neuroendocrine tumors and extensive bone metastases.",
+      "summary": "Peptide receptor radionuclide therapy (PRRT) with 177Lu-DOTATATE has transformed the treatment for advanced gastroenteropancreatic neuroendocrine tumors (NETs). However, hematological toxicity and treatment-related myeloid neoplasms (t-MN), remains a concern particularly in patients with extensive bone metastases. This study aimed to evaluate the hematological safety of 177Lu-DOTATATE PRRT in patients with advanced NETs and extensive bone metastases.",
+      "authors": "Mosalem OM, Parent E, Mahadevia H, Young JR, Johnson GB, Kendi AT, Yang M, Patnaik MM, McGarrah P, Hobday T, Sonbol MB, Halfdanarson TR, Starr JS.",
+      "journal": "MED",
+      "year": "2026",
+      "date": "2026-11-26",
+      "country": "USA",
+      "isotopes": [
+        "Lu-177"
+      ],
+      "url": "https://doi.org/10.1007/s00259-026-08198-2"
     }
   ]
 }
